@@ -1,0 +1,275 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #000000;
+    padding: 20px;
+}
+
+.header img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.header h1 {
+    color: #ff6600;
+    margin: 0;
+    font-size: 32px;
+}
+
+.apresentacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.apresentacao img {
+    width: 100%;
+    max-width: 900px;
+    border-radius: 10px;
+    border: 4px solid #ff6600;
+}
+
+.apresentacao h2 {
+    color: #ff6600; 
+}
+
+.apresentacao-texto {
+    margin-top: 20px;
+}
+
+.apresentacao button {
+    background-color: #ff6600;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.treinos {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.treinos h2 {
+    color: #ff6600;
+}
+
+.treinos-lista {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.treino {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    border: 2px solid #ff6600;
+}
+
+.treino img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.treino h3 {
+    color: #ffffff; 
+}
+
+.beneficios {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.beneficios h2 {
+    color: #ff6600;
+}
+
+.beneficios-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    align-items: center;
+}
+
+.beneficios-lista li {
+    background-color: #ff6600;
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 400px;
+    font-weight: bold;
+}
+
+.contato {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.contato h2 {
+    color: #ff6600;
+}
+
+.contato-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 300px;
+}
+
+.contato-form input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.contato-form button {
+    background-color: #ff6600;
+    color: #ffffff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: #111111;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #ff6600;
+}
+/* Busca dos serviços */
+.busca-treinos {
+    width: 100%;
+    max-width: 350px;
+    margin: 10px auto 20px;
+    text-align: left;
+}
+
+.busca-treinos label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.busca-treinos input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ff6600;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Os cards continuam com o visual original e agora podem ser abertos. */
+.treino {
+    display: block;
+    box-sizing: border-box;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.treino:hover {
+    transform: translateY(-3px);
+}
+
+.treino:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+.ver-detalhes {
+    display: inline-block;
+    margin-top: 8px;
+    color: #ff6600;
+    font-weight: bold;
+}
+
+/* Visualização completa de um serviço, seguindo o exemplo do professor. */
+.treino-completo {
+    max-width: 800px;
+    margin: 20px auto 0;
+    padding: 20px;
+    border: 2px solid #ff6600;
+    border-radius: 10px;
+    background-color: #1a1a1a;
+    text-align: left;
+}
+
+.treino-completo button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff6600;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.treino-completo img {
+    display: block;
+    width: 100%;
+    max-height: 350px;
+    margin: 20px 0;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.treino-completo h3 {
+    color: #ff6600;
+}
+
+.treino-completo p {
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.status-servicos,
+.erro-servicos {
+    margin: 20px auto;
+}
+
+.erro-servicos {
+    color: #ffb199;
+}
