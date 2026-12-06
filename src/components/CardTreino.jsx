@@ -14,7 +14,7 @@ const CardTreino = ({ item, aoAbrir }) => {
             <img src={imagens[item.imagem]} alt={item.titulo} />
             <h3>{item.titulo}</h3>
             <p>{item.descricao}</p>
-            <span className="ver-detalhes">Ver detalhes →</span>
+            <span className="ver-detalhes">Ver detalhes (clique aqui)</span>
         </button>
     );
 };
