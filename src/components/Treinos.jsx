@@ -14,7 +14,7 @@ const Treinos = () => {
     useEffect(() => {
         const carregarTreinos = async () => {
             try {
-                const resposta = await fetch("/treinos.json");
+                const resposta = await fetch("https://mtjr4.github.io/forca-ativa-dados/treinos.json");
 
                 if (!resposta.ok) {
                     throw new Error("Não foi possível carregar os serviços.");
